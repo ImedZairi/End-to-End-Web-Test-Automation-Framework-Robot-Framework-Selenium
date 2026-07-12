@@ -1,0 +1,12 @@
+# Robot Framework screenshots
+selenium-screenshot-*.png
+
+# Robot Framework generated reports
+reports/
+log.html
+report.html
+output.xml
+
+# Python cache files
+__pycache__/
+*.pyc
